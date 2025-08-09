@@ -1,6 +1,6 @@
 <?php
 use App\Livewire\Todolist;
-// use App\Livewire\Counter;
+use App\Livewire\Counter;
 use App\Livewire\Settings\Appearance;
 use App\Livewire\Settings\Password;
 use App\Livewire\Settings\Profile;
@@ -8,7 +8,7 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('Todolist', Todolist::class);
 
-// Route::get('Counter', Counter::class);
+Route::get('Counter', Counter::class);
 
 Route::get('/', function () {
     return view('welcome');
